@@ -1,4 +1,4 @@
-# Hi, I'm KElvin 👋
+# Hi, I'm Kelvin 👋
 
 **Security engineer focused on detection engineering, security tooling, and GRC.**
 I build things that find problems (scanners, detections, email filters) and the documents that turn those findings into decisions (gap analyses, policies, playbooks).
